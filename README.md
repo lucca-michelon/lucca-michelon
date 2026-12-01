@@ -6,9 +6,10 @@ Over the last four years I've worked in wealth management, consulting, debt capi
 
 ## Projects
 
-Case studies and demos are being published here. Coming soon:
+- **[FIDC Credit Agent](https://github.com/lucca-michelon/fidc-credit-agent)** — Type a fund's CNPJ, get a credit report built from public CVM data. A rebuild of the AI agent that cut credit analysis at Mercado Bitcoin from two weeks to three business days. `Python` `Claude API` `pandas`
 
-- **FIDC Credit Agent** — AI agent that turns public CVM data into a fund risk summary
+Coming soon:
+
 - **Commercial Intelligence** — data tools to prioritize client outreach across an advisory network
 - **Sr. Michael** — pet care web app built end-to-end with AI tooling
 

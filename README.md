@@ -7,10 +7,10 @@ Over the last four years I've worked in wealth management, consulting, debt capi
 ## Projects
 
 - **[FIDC Credit Agent](https://github.com/lucca-michelon/fidc-credit-agent)** — Type a fund's CNPJ, get a credit report built from public CVM data. A rebuild of the AI agent that cut credit analysis at Mercado Bitcoin from two weeks to three business days. `Python` `Claude API` `pandas`
+- **[Referral Outreach Planner](https://github.com/lucca-michelon/referral-outreach-planner)** — Turns an advisor's client book into a 12-month referral plan with a projected funnel. Offices that adopted the routine raised 30% more new money than the rest of the network. `Python` `pandas` `Power BI`
 
 Coming soon:
 
-- **Commercial Intelligence** — data tools to prioritize client outreach across an advisory network
 - **Sr. Michael** — pet care web app built end-to-end with AI tooling
 
 ## Stack
